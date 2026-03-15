@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "Vectorized Posit Division Unit"
+message: "If you use this work, please cite the thesis below."
+type: software
+authors:
+  - family-names: Enescu
+    given-names: David
+    affiliation: "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+repository-code: "https://github.com/davidenescu/posit-division-unit"
+license: Apache-2.0
+preferred-citation:
+  type: thesis
+  title: "Conceptual Design, Implementation & Evaluation of a Vectorized Posit Division Unit"
+  authors:
+    - family-names: Enescu
+      given-names: David
+  year: 2025
+  institution:
+    name: "Friedrich-Alexander-Universität Erlangen-Nürnberg"
+  thesis-type: "Master's Thesis"

@@ -1,0 +1,30 @@
+# Vivado project files
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
+*.gen/
+*.jou
+*.log
+*.str
+*.bit
+*.ltx
+*.dcp
+*.wdb
+*.wcfg
+
+# Simulation outputs
+*.ghw
+*.vcd
+*.cf
+work-obj*.cf
+
+# Editor files
+*.swp
+*~
+.vscode/
+.idea/
+*.DS_Store

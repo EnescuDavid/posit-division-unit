@@ -1,0 +1,1 @@
+create_clock -name clk_100 -period 8 [get_ports i_clk]
